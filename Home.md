@@ -5,5 +5,5 @@ Other libraries and tech to explore...
 ## Code generators
 
 ### Object mappers:
-[Model Mapper](https://modelmapper.org/)
-[MapStruct](https://mapstruct.org/)
+* [Model Mapper](https://modelmapper.org/)
+* [MapStruct](https://mapstruct.org/)
